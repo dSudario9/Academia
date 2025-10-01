@@ -1,0 +1,36 @@
+Nome: Luan 
+CPF: 033.409.223-43
+Nome da Mãe: Maria 
+Idade: 12
+Peso:  (53,50kg - 74kg)
+Categoria: Juvenil (16 e 17)
+Nome do Professor: Marcio
+Academia: Time Tatico
+Faixa: Roxa
+Sexo: Masculino
+Opção: NOGI + ABS (categorias + absoluto)
+
+Nome: Alex Silva
+CPF: 022.409.223-54
+Nome da Mãe: Maria
+Idade: 15
+Peso: (23,30kg - 26,30kg)
+Categoria: Infantil A( 8 e 9)
+Nome do Professor: Luan
+Academia: Academia1
+Faixa: Amarela
+Sexo: Masculino
+Opção: GI + ABS (categoria + absoluto)
+
+Nome: Dorian Sudario text0 2 
+CPF: 022.409.223-54
+Nome da Mãe: Mae teste 
+Idade: 12
+Peso: Galo (Rooster)
+Categoria: 
+Nome do Professor: Luan
+Academia: Academia1
+Faixa: Cinza
+Sexo: Masculino
+Opção: GI + ABS (categoria + absoluto)
+
